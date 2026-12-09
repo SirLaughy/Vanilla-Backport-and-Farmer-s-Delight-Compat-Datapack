@@ -1,0 +1,9 @@
+{
+	"pack": {
+		"description": "Bridges the gap between the Vanilla Backport mod and the Farmers Delight mod.",
+		"pack_format": 88,
+        "min_format": 88,
+        "max_format": 88
+
+	}
+}
